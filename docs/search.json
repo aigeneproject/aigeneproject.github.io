@@ -1,5 +1,12 @@
 [
   {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "AI Genomics Education Network",
+    "section": "",
+    "text": "Welcome!\n\n\nAbout\nMore details coming soon!"
+  },
+  {
     "objectID": "assets/branding.html",
     "href": "assets/branding.html",
     "title": "AI-GENe Project",
@@ -33,12 +40,5 @@
     "title": "AI-GENe Project",
     "section": "",
     "text": "#73b263 #005600 #f6edd9 #9999cc"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "AI Genomics Education Network",
-    "section": "",
-    "text": "Welcome!\n\n\nAbout\nMore details coming soon!"
   }
 ]
