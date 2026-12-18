@@ -1,0 +1,63 @@
+/* Color variables are set in style_config_default.css */
+
+/* Add space below the navigation bar */
+body {
+  margin-top: 100px;
+}
+
+:root {
+  /* Green */
+  --color-green1: #C9E7C2;
+  --color-green2: #A2D395;
+  --color-green3: #73B263;
+  --color-green4: #4D923A;
+  --color-green5: #3D741E;
+
+  /* Teal */
+  --color-teal1: #A7C7C1;
+  --color-teal2: #709F97;
+  --color-teal3: #4B867C;
+  --color-teal4: #2C6E63;
+  --color-teal5: #16574C;
+
+  /* Peach / Terracotta */
+  --color-peach1: #FFE7D6;
+  --color-peach2: #FBCFB1;
+  --color-peach3: #D39C76;
+  --color-peach4: #AE7645;
+  --color-peach5: #894D23;
+
+  /* Rose */
+  --color-rose1: #F9D1D5;
+  --color-rose2: #F1AAB2;
+  --color-rose3: #CB717B;
+  --color-rose4: #A7434E;
+  --color-rose5: #84222D;
+}
+
+/* Add color behind a major point on your website */
+.banner_color {
+  background-color: var(--banner-color);
+  font-weight: bold;
+}
+
+/* Center and bold text */
+.center {
+  font-weight: bold;
+  text-align: center;
+}
+
+/* Style buttons */
+.btn {
+  background-color: var(--button-color);
+  border: none;
+  color: var(--button-text-color);
+  padding: 8px 20px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* Darker background on mouse-over */
+.btn:hover {
+  background-color: var(--hover-color);
+}

@@ -1,9 +1,15 @@
 project:
   type: website
+  render:
+    - "*.qmd"
   output-dir: docs
   
 website:
   title: "AI-GENe"
+  favicon: assets/favicon.ico
+  google-analytics: "G-XXXX"
+  site-url: https://aigeneproject.org
+  repo-url: https://github.com/aigeneproject/aigeneproject.github.io
   navbar:
     left:
     - text: ""
@@ -11,11 +17,13 @@ website:
       icon: fa-home
     - text: Contact
       href: _contact.qmd
+  page-footer:
+    center: |
+      <p style="text-align:center;"> <small> This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0 License</a>. </small></p>
+      <p style="text-align:center;"> <small> AI-GENe is funded by the National Institute of General Medical Sciences (NIGMS) <a href="https://reporter.nih.gov/project-details/11438147">R25GM166855.</a> </p></small>
 
 format:
   html:
-    theme: cosmo
-    css:
-      - assets/style_config_default.css
-      - assets/style.css
+    css: styles.css
     toc: true
+    link-external-newwindow: true
