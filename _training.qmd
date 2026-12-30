@@ -1,7 +1,0 @@
----
-format:
-  html:
-    toc: false
----
-
-### Training Academy

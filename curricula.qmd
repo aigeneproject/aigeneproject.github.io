@@ -6,9 +6,9 @@ format:
 
 ### Curricula
 
-Hands-on research-like experiences lead to greater student retention in biomedical sciences. Yet, many lack infrastructure and access to cutting-edge tools for these opportunities. 
+Hands-on research-like experiences lead to greater student retention in biomedical sciences. Yet, many lack infrastructure and access to cutting-edge tools for these opportunities.
 
-As part of the AI-GENe program, we are creating nine modules across three curriculum tracks centered on AI tools, genomics, and metagenomics. These modules are designed for easy integration into existing undergraduate biology courses and accessible to instructors with minimal genomics or data science experience. 
+As part of the AI-GENe program, we are creating nine modules across three curriculum tracks centered on AI tools, genomics, and metagenomics. These modules are designed for easy integration into existing undergraduate biology courses and accessible to instructors with minimal genomics or data science experience.
 
 <br>
 
@@ -33,7 +33,7 @@ AI models from genome to proteome.
 ![](assets/icons/sample-lab-tests-28809_512.png)
 
 ::: {.project-copy}
-### Metagenomics: From Collection to Computation
+### Metagenomics from Collection to Computation
 
 Nanopore sequencing from soil collection to data analysis.
 :::
@@ -49,7 +49,7 @@ Nanopore sequencing from soil collection to data analysis.
 ![](assets/icons/microscope-3953_512.png)
 
 ::: {.project-copy}
-### Enhancing research training through a miniCURE
+### Enhancing research training miniCURE
 
 Independent project work in the age of AI.
 :::

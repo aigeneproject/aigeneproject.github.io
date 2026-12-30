@@ -28,7 +28,7 @@ We believe these efforts will help prepare students and faculty alike in the lat
 Browse and learn about piloting our content for the classroom.
 :::
 
-[Our Curricula](_curricula.qmd){.project-button}
+[Our Curricula](curricula.qmd){.project-button}
 
 ::::
 
