@@ -1,0 +1,59 @@
+---
+format:
+  html:
+    toc: false
+---
+
+### Curricula
+
+Hands-on research-like experiences lead to greater student retention in biomedical sciences. Yet, many lack infrastructure and access to cutting-edge tools for these opportunities. 
+
+As part of the AI-GENe program, we are creating nine modules across three curriculum tracks centered on AI tools, genomics, and metagenomics. These modules are designed for easy integration into existing undergraduate biology courses and accessible to instructors with minimal genomics or data science experience. 
+
+<br>
+
+:::: {.project-callout}
+
+![](assets/icons/artificial-intelligence-genetics-healthcare-23893_512.png)
+
+::: {.project-copy}
+### Fundamentals of Genomics
+
+AI models from genome to proteome.
+:::
+
+[Coming Soon!](curricula.qmd){.project-button}
+
+::::
+
+<br>
+
+:::: {.project-callout}
+
+![](assets/icons/sample-lab-tests-28809_512.png)
+
+::: {.project-copy}
+### Metagenomics: From Collection to Computation
+
+Nanopore sequencing from soil collection to data analysis.
+:::
+
+[Coming Soon!](curricula.qmd){.project-button}
+
+::::
+
+<br>
+
+:::: {.project-callout}
+
+![](assets/icons/microscope-3953_512.png)
+
+::: {.project-copy}
+### Enhancing research training through a miniCURE
+
+Independent project work in the age of AI.
+:::
+
+[Coming Soon!](curricula.qmd){.project-button}
+
+::::

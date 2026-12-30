@@ -13,7 +13,7 @@ website:
   navbar:
     left:
     - text: Curricula
-      href: _curricula.qmd
+      href: curricula.qmd
     - text: Community
       href: _community.qmd
     - text: Training Academy
