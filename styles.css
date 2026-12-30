@@ -1,0 +1,137 @@
+
+/* Add space below the navigation bar */
+body {
+  margin-top: 10px;
+}
+
+:root {
+  /* Green */
+  --color-green1: #C9E7C2;
+  --color-green2: #A2D395;
+  --color-green3: #73B263;
+  --color-green4: #4D923A;
+  --color-green5: #3D741E;
+
+  /* Teal */
+  --color-teal1: #A7C7C1;
+  --color-teal2: #709F97;
+  --color-teal3: #4B867C;
+  --color-teal4: #2C6E63;
+  --color-teal5: #16574C;
+
+  /* Peach / Terracotta */
+  --color-peach1: #FFE7D6;
+  --color-peach2: #FBCFB1;
+  --color-peach3: #D39C76;
+  --color-peach4: #AE7645;
+  --color-peach5: #894D23;
+
+  /* Rose */
+  --color-rose1: #F9D1D5;
+  --color-rose2: #F1AAB2;
+  --color-rose3: #CB717B;
+  --color-rose4: #A7434E;
+  --color-rose5: #84222D;
+}
+
+
+
+/* Navbar background, height, and border */
+.navbar {
+  background-color: var(--color-teal3);
+  min-height: 70px;
+  border-bottom: 3px solid var(--color-teal1);
+}
+
+
+
+
+/* Add color behind a major point on your website */
+.banner_color {
+  background-color: var(--color-teal5);
+  font-weight: bold;
+}
+
+/* Center and bold text */
+.center {
+  font-weight: bold;
+  text-align: center;
+}
+
+/* Style buttons */
+.btn {
+  background-color: var(--color-teal3);
+  border: none;
+  color: var(--button-text-color);
+  padding: 8px 20px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* Darker background on mouse-over */
+.btn:hover {
+  background-color: var(--color-teal1);
+}
+
+
+
+
+/* front page project callout box */
+
+.project-callout {
+  display: grid;
+  grid-template-columns: 150px 1fr auto;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1.25rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+}
+
+.project-callout > p {
+  margin: 0;
+}
+
+.project-callout img {
+  display: block;
+  width: 150px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.project-copy h3 {
+  color: var(--color-teal4);
+}
+
+.project-copy p {
+  margin: 0.35rem 0 0;
+}
+
+.project-button {
+  display: inline-block;
+  padding: 0.75rem 1.1rem;
+  border-radius: 999px;
+  background: var(--color-teal4);
+  color: white !important;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.project-button:hover {
+  background: var(--color-teal3);
+}
+
+@media (max-width: 400px) {
+  .project-callout {
+    grid-template-columns: 1fr;
+  }
+
+  .project-callout img {
+    width: 100%;
+    height: 180px;
+  }
+}

@@ -12,10 +12,13 @@ website:
   repo-url: https://github.com/aigeneproject/aigeneproject.github.io
   navbar:
     left:
-    - text: ""
-      href: index.qmd
-      icon: fa-home
-    - text: Contact
+    - text: Curricula
+      href: _curricula.qmd
+    - text: Community
+      href: _community.qmd
+    - text: Training Academy
+      href: _training.qmd
+    - text: Contact Us
       href: _contact.qmd
   page-footer:
     center: |

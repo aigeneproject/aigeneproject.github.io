@@ -1,9 +1,7 @@
 ---
-title: "**Contact Us**"
-output:
-  html_document
+format:
+  html:
+    toc: false
 ---
 
-
-
-Coming soon!
+### Contact Us

@@ -1,15 +1,63 @@
 ---
-title: "**AI Genomics Education Network**"
-output:
-  html_document
+format:
+  html:
+    toc: false
 ---
 
-<div class = "banner_color">
-Welcome!  
-</div>
+```{r, fig.align='center', fig.alt= "AI-GENe icon is a DNA helix with community members working inside it.", echo = FALSE, out.width="70%"}
+knitr::include_graphics("assets/AI-GENe-full-transparent.png")
+```
 
-### **About**
+### Welcome!
 
-More details coming soon!
+The AI-driven Genomic Education Network (AI-GENe) is ..
 
+We focus on.. 
 
+<br>
+
+:::: {.project-callout}
+
+![](assets/icons/laptop-online-education-12493_256.png)
+
+::: {.project-copy}
+### AI-GENe Curricula
+
+Browse and learn about piloting our content for the classroom.
+:::
+
+[Our curricula](_curricula.qmd){.project-button}
+
+::::
+
+<br>
+
+:::: {.project-callout}
+
+![](assets/icons/laptop-online-education-12493_256.png)
+
+::: {.project-copy}
+### Faculty Community
+
+Discover workshops, development, and equipment loan opportunities.
+:::
+
+[Our community](_community.qmd){.project-button}
+
+::::
+
+<br>
+
+:::: {.project-callout}
+
+![](assets/icons/laptop-online-education-12493_256.png)
+
+::: {.project-copy}
+### Training Academy
+
+Explore the Galaxy Training Academy and AI-GENe partnership.
+:::
+
+[Training Academy](_training.qmd){.project-button}
+
+::::

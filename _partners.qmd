@@ -1,0 +1,10 @@
+---
+format:
+  html:
+    toc: false
+---
+
+### Partners
+
+More details coming soon!
+
