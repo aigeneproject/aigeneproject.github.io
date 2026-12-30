@@ -17,9 +17,9 @@ website:
     - text: Community
       href: community.qmd
     - text: Training Academy
-      href: _training.qmd
+      href: training.qmd
     - text: Contact Us
-      href: _contact.qmd
+      href: contact.qmd
   page-footer:
     center: |
       <p style="text-align:center;"> <small> This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0 License</a>. </small></p>

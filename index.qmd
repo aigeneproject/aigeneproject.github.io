@@ -60,6 +60,6 @@ Discover workshops, development, and equipment loan opportunities.
 Explore the Galaxy Training Academy and AI-GENe partnership.
 :::
 
-[Training Academy](_training.qmd){.project-button}
+[Training Academy](training.qmd){.project-button}
 
 ::::
