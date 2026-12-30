@@ -44,7 +44,7 @@ Browse and learn about piloting our content for the classroom.
 Discover workshops, development, and equipment loan opportunities.
 :::
 
-[Our Community](_community.qmd){.project-button}
+[Our Community](community.qmd){.project-button}
 
 ::::
 

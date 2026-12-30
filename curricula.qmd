@@ -4,7 +4,7 @@ format:
     toc: false
 ---
 
-### Curricula
+## Curricula
 
 Hands-on research-like experiences lead to greater student retention in biomedical sciences. Yet, many lack infrastructure and access to cutting-edge tools for these opportunities.
 
@@ -57,3 +57,13 @@ Independent project work in the age of AI.
 [Coming Soon!](curricula.qmd){.project-button}
 
 ::::
+
+
+## Keep in Touch
+
+To be notified of AI-GENe events and/or community updates, please fill out our contact form below.
+
+<div id="contactsurvey">
+
+<iframe src="https://docs.google.com/forms/d/e/1FAIpQLSdJA8-dfGkuT4QFSSagl6NCmD_ODQYLdDXAjql9XWJxb_UiBw/viewform?embedded=true" style="width: 100%;" height="700" align="middle" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
+</div>

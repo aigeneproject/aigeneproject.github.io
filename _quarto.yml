@@ -15,7 +15,7 @@ website:
     - text: Curricula
       href: curricula.qmd
     - text: Community
-      href: _community.qmd
+      href: community.qmd
     - text: Training Academy
       href: _training.qmd
     - text: Contact Us
