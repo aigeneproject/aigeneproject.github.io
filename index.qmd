@@ -10,15 +10,17 @@ knitr::include_graphics("assets/AI-GENe-full-transparent.png")
 
 ### Welcome!
 
-The AI-driven Genomic Education Network (AI-GENe) is ..
-
-We focus on.. 
+The AI-driven Genomic Education Network (AI-GENe) is a partnership between researchers and educators at the intersection of artificial intelligence, genomics, and biomedical research.
+ 
+AI is revolutionizing biomedicine, but many teaching-intensive institutions lack resources to integrate these technologies into their curricula. AI-GENe addresses this gap through three initiatives: (1) modular curriculum development in AI and genomics, (2) cohort-based community of training and practice, and (3) scalable online training.
+  
+We believe these efforts will help prepare students and faculty alike in the latest techniques, supporting our community in rewarding, data-driven careers.
 
 <br>
 
 :::: {.project-callout}
 
-![](assets/icons/laptop-online-education-12493_256.png)
+![](assets/icons/opened-book-4982_512.png)
 
 ::: {.project-copy}
 ### AI-GENe Curricula
@@ -26,7 +28,7 @@ We focus on..
 Browse and learn about piloting our content for the classroom.
 :::
 
-[Our curricula](_curricula.qmd){.project-button}
+[Our Curricula](_curricula.qmd){.project-button}
 
 ::::
 
@@ -34,7 +36,7 @@ Browse and learn about piloting our content for the classroom.
 
 :::: {.project-callout}
 
-![](assets/icons/laptop-online-education-12493_256.png)
+![](assets/icons/group-chat-team-conversation-17525_512.png)
 
 ::: {.project-copy}
 ### Faculty Community
@@ -42,7 +44,7 @@ Browse and learn about piloting our content for the classroom.
 Discover workshops, development, and equipment loan opportunities.
 :::
 
-[Our community](_community.qmd){.project-button}
+[Our Community](_community.qmd){.project-button}
 
 ::::
 
@@ -50,7 +52,7 @@ Discover workshops, development, and equipment loan opportunities.
 
 :::: {.project-callout}
 
-![](assets/icons/laptop-online-education-12493_256.png)
+![](assets/icons/video-conference-7537_512.png)
 
 ::: {.project-copy}
 ### Training Academy
