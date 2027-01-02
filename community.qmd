@@ -1,0 +1,32 @@
+---
+format:
+  html:
+    toc: false
+---
+
+## Community
+
+AI-GENe recognizes that educators require ongoing support, training, and community to adopt innovative content.
+
+Our vision is a sustainable network through: comprehensive train-the-trainer workshops, a sustained community of practice to reduce isolation, and direct support for equipment and curriculum development. We aim to track our success through pre-post retrospective surveys and classroom implementation tracking.
+
+**Offerings:**
+
+* Hands-on workshops
+
+* Virtual workshops
+
+* Curriculum Development Days
+
+* Support to develop additional curricula
+
+* Nanopore equipment loan program
+
+## Keep in Touch
+
+To be notified of AI-GENe events and/or community updates, please fill out our contact form below.
+
+<div id="contactsurvey">
+
+<iframe src="https://docs.google.com/forms/d/e/1FAIpQLSdJA8-dfGkuT4QFSSagl6NCmD_ODQYLdDXAjql9XWJxb_UiBw/viewform?embedded=true" style="width: 100%;" height="700" align="middle" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
+</div>
