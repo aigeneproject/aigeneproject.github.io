@@ -1,0 +1,21 @@
+---
+format:
+  html:
+    toc: false
+---
+
+## Training Academy
+
+:::: {.project-callout}
+
+![](assets/icons/video-conference-7537_512.png)
+
+::: {.project-copy}
+### Galaxy + AI-GENe Training Academy
+
+Coming May 2027, stay tuned!
+:::
+
+[More Information](https://training.galaxyproject.org/training-material/news/2026/12/04/gta2027-save-the-date.html){.project-button}
+
+::::

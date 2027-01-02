@@ -1,15 +1,65 @@
 ---
-title: "**AI Genomics Education Network**"
-output:
-  html_document
+format:
+  html:
+    toc: false
 ---
 
-<div class = "banner_color">
-Welcome!  
-</div>
+```{r, fig.align='center', fig.alt= "AI-GENe icon is a DNA helix with community members working inside it.", echo = FALSE, out.width="70%"}
+knitr::include_graphics("assets/AI-GENe-full-transparent.png")
+```
 
-### **About**
+### Welcome!
 
-More details coming soon!
+The AI-driven Genomic Education Network (AI-GENe) is a partnership between researchers and educators at the intersection of artificial intelligence, genomics, and biomedical research.
+ 
+AI is revolutionizing biomedicine, but many teaching-intensive institutions lack resources to integrate these technologies into their curricula. AI-GENe addresses this gap through three initiatives: (1) modular curriculum development in AI and genomics, (2) cohort-based community of training and practice, and (3) scalable online training.
+  
+We believe these efforts will help prepare students and faculty alike in the latest techniques, supporting our community in rewarding, data-driven careers.
 
+<br>
 
+:::: {.project-callout}
+
+![](assets/icons/opened-book-4982_512.png)
+
+::: {.project-copy}
+### AI-GENe Curricula
+
+Browse and learn about piloting our content for the classroom.
+:::
+
+[Our Curricula](curricula.qmd){.project-button}
+
+::::
+
+<br>
+
+:::: {.project-callout}
+
+![](assets/icons/group-chat-team-conversation-17525_512.png)
+
+::: {.project-copy}
+### Faculty Community
+
+Discover workshops, development, and equipment loan opportunities.
+:::
+
+[Our Community](community.qmd){.project-button}
+
+::::
+
+<br>
+
+:::: {.project-callout}
+
+![](assets/icons/video-conference-7537_512.png)
+
+::: {.project-copy}
+### Training Academy
+
+Explore the Galaxy Training Academy and AI-GENe partnership.
+:::
+
+[Training Academy](training.qmd){.project-button}
+
+::::
