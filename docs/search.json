@@ -1,44 +1,86 @@
 [
   {
-    "objectID": "assets/branding.html",
-    "href": "assets/branding.html",
-    "title": "AI-GENe Project",
+    "objectID": "training.html",
+    "href": "training.html",
+    "title": "AI-GENe",
     "section": "",
-    "text": "#73b263 #3fa073 #078b7c #00757b #205e6e #2f4858\n\n\n\n#73b263 #3e7d32 #dff8d5 #0055b3\n\n\n\n#73b263 #3f4a3c #a3af9e #00b6e1 #0080aa\n\n\n\n#73b263 #005600 #f6edd9 #9999cc"
+    "text": "Coming May 2027, stay tuned!\n\nMore Information"
   },
   {
-    "objectID": "assets/branding.html#generic-gradient",
-    "href": "assets/branding.html#generic-gradient",
-    "title": "AI-GENe Project",
+    "objectID": "training.html#training-academy",
+    "href": "training.html#training-academy",
+    "title": "AI-GENe",
     "section": "",
-    "text": "#73b263 #3fa073 #078b7c #00757b #205e6e #2f4858"
-  },
-  {
-    "objectID": "assets/branding.html#spot-palette",
-    "href": "assets/branding.html#spot-palette",
-    "title": "AI-GENe Project",
-    "section": "",
-    "text": "#73b263 #3e7d32 #dff8d5 #0055b3"
-  },
-  {
-    "objectID": "assets/branding.html#classy-palette",
-    "href": "assets/branding.html#classy-palette",
-    "title": "AI-GENe Project",
-    "section": "",
-    "text": "#73b263 #3f4a3c #a3af9e #00b6e1 #0080aa"
-  },
-  {
-    "objectID": "assets/branding.html#highlight-palette",
-    "href": "assets/branding.html#highlight-palette",
-    "title": "AI-GENe Project",
-    "section": "",
-    "text": "#73b263 #005600 #f6edd9 #9999cc"
+    "text": "Coming May 2027, stay tuned!\n\nMore Information"
   },
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "AI Genomics Education Network",
+    "title": "AI-GENe",
     "section": "",
-    "text": "Welcome!\n\n\nAbout\nMore details coming soon!"
+    "text": "Welcome!\nThe AI-driven Genomic Education Network (AI-GENe) is a partnership between researchers and educators at the intersection of artificial intelligence, genomics, and biomedical research.\nAI is revolutionizing biomedicine, but many teaching-intensive institutions lack resources to integrate these technologies into their curricula. AI-GENe addresses this gap through three initiatives: (1) modular curriculum development in AI and genomics, (2) cohort-based community of training and practice, and (3) scalable online training.\nWe believe these efforts will help prepare students and faculty alike in the latest techniques, supporting our community in rewarding, data-driven careers.\n\n\n\n\nAI-GENe Curricula\nBrowse and learn about piloting our content for the classroom.\n\nOur Curricula\n\n\n\n\n\nFaculty Community\nDiscover workshops, development, and equipment loan opportunities.\n\nOur Community\n\n\n\n\n\nTraining Academy\nExplore the Galaxy Training Academy and AI-GENe partnership.\n\nTraining Academy"
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "AI-GENe",
+    "section": "",
+    "text": "To be notified of AI-GENe events and/or community updates, please fill out our contact form below.\n\n\nLoading…"
+  },
+  {
+    "objectID": "contact.html#contact-us",
+    "href": "contact.html#contact-us",
+    "title": "AI-GENe",
+    "section": "",
+    "text": "To be notified of AI-GENe events and/or community updates, please fill out our contact form below.\n\n\nLoading…"
+  },
+  {
+    "objectID": "community.html",
+    "href": "community.html",
+    "title": "AI-GENe",
+    "section": "",
+    "text": "AI-GENe recognizes that educators require ongoing support, training, and community to adopt innovative content.\nOur vision is a sustainable network through: comprehensive train-the-trainer workshops, a sustained community of practice to reduce isolation, and direct support for equipment and curriculum development. We aim to track our success through pre-post retrospective surveys and classroom implementation tracking.\nOfferings:\n\nHands-on workshops\nVirtual workshops\nCurriculum Development Days\nSupport to develop additional curricula\nNanopore equipment loan program"
+  },
+  {
+    "objectID": "community.html#community",
+    "href": "community.html#community",
+    "title": "AI-GENe",
+    "section": "",
+    "text": "AI-GENe recognizes that educators require ongoing support, training, and community to adopt innovative content.\nOur vision is a sustainable network through: comprehensive train-the-trainer workshops, a sustained community of practice to reduce isolation, and direct support for equipment and curriculum development. We aim to track our success through pre-post retrospective surveys and classroom implementation tracking.\nOfferings:\n\nHands-on workshops\nVirtual workshops\nCurriculum Development Days\nSupport to develop additional curricula\nNanopore equipment loan program"
+  },
+  {
+    "objectID": "community.html#keep-in-touch",
+    "href": "community.html#keep-in-touch",
+    "title": "AI-GENe",
+    "section": "Keep in Touch",
+    "text": "Keep in Touch\nTo be notified of AI-GENe events and/or community updates, please fill out our contact form below.\n\n\nLoading…"
+  },
+  {
+    "objectID": "curricula.html",
+    "href": "curricula.html",
+    "title": "AI-GENe",
+    "section": "",
+    "text": "Hands-on research-like experiences lead to greater student retention in biomedical sciences. Yet, many lack infrastructure and access to cutting-edge tools for these opportunities.\nAs part of the AI-GENe program, we are creating nine modules across three curriculum tracks centered on AI tools, genomics, and metagenomics. These modules are designed for easy integration into existing undergraduate biology courses and accessible to instructors with minimal genomics or data science experience.\n\n\n\n\n\nAI models from genome to proteome.\n\nComing Soon!\n\n\n\n\n\n\nNanopore sequencing from soil collection to data analysis.\n\nComing Soon!\n\n\n\n\n\n\nIndependent project work in the age of AI.\n\nComing Soon!"
+  },
+  {
+    "objectID": "curricula.html#curricula",
+    "href": "curricula.html#curricula",
+    "title": "AI-GENe",
+    "section": "",
+    "text": "Hands-on research-like experiences lead to greater student retention in biomedical sciences. Yet, many lack infrastructure and access to cutting-edge tools for these opportunities.\nAs part of the AI-GENe program, we are creating nine modules across three curriculum tracks centered on AI tools, genomics, and metagenomics. These modules are designed for easy integration into existing undergraduate biology courses and accessible to instructors with minimal genomics or data science experience.\n\n\n\n\n\nAI models from genome to proteome.\n\nComing Soon!\n\n\n\n\n\n\nNanopore sequencing from soil collection to data analysis.\n\nComing Soon!\n\n\n\n\n\n\nIndependent project work in the age of AI.\n\nComing Soon!"
+  },
+  {
+    "objectID": "curricula.html#keep-in-touch",
+    "href": "curricula.html#keep-in-touch",
+    "title": "AI-GENe",
+    "section": "Keep in Touch",
+    "text": "Keep in Touch\nTo be notified of AI-GENe events and/or community updates, please fill out our contact form below.\n\n\nLoading…"
+  },
+  {
+    "objectID": "partners.html",
+    "href": "partners.html",
+    "title": "AI-GENe",
+    "section": "",
+    "text": "Partners\nMore details coming soon!"
   }
 ]

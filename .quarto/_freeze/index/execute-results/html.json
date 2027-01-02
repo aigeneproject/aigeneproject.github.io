@@ -1,0 +1,15 @@
+{
+  "hash": "c6185a9f2c2e944e43de32f620199f7d",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\nformat:\n  html:\n    toc: false\n---\n\n\n::: {.cell layout-align=\"center\"}\n::: {.cell-output-display}\n![](assets/AI-GENe-full-transparent.png){fig-align='center' fig-alt='AI-GENe icon is a DNA helix with community members working inside it.' width=70%}\n:::\n:::\n\n\n### Welcome!\n\nThe AI-driven Genomic Education Network (AI-GENe) is a partnership between researchers and educators at the intersection of artificial intelligence, genomics, and biomedical research.\n \nAI is revolutionizing biomedicine, but many teaching-intensive institutions lack resources to integrate these technologies into their curricula. AI-GENe addresses this gap through three initiatives: (1) modular curriculum development in AI and genomics, (2) cohort-based community of training and practice, and (3) scalable online training.\n  \nWe believe these efforts will help prepare students and faculty alike in the latest techniques, supporting our community in rewarding, data-driven careers.\n\n<br>\n\n:::: {.project-callout}\n\n![](assets/icons/opened-book-4982_512.png)\n\n::: {.project-copy}\n### AI-GENe Curricula\n\nBrowse and learn about piloting our content for the classroom.\n:::\n\n[Our Curricula](curricula.qmd){.project-button}\n\n::::\n\n<br>\n\n:::: {.project-callout}\n\n![](assets/icons/group-chat-team-conversation-17525_512.png)\n\n::: {.project-copy}\n### Faculty Community\n\nDiscover workshops, development, and equipment loan opportunities.\n:::\n\n[Our Community](community.qmd){.project-button}\n\n::::\n\n<br>\n\n:::: {.project-callout}\n\n![](assets/icons/video-conference-7537_512.png)\n\n::: {.project-copy}\n### Training Academy\n\nExplore the Galaxy Training Academy and AI-GENe partnership.\n:::\n\n[Training Academy](training.qmd){.project-button}\n\n::::\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}
